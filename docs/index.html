@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily Brief - 个人信息推送站">
+    <title>Daily Brief - 每日信息简报</title>
+    <style>
+        /* ============= 全局样式 ============= */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background-attachment: fixed;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* ============= 容器 ============= */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* ============= 头部 ============= */
+        header {
+            background: white;
+            border-radius: 10px;
+            padding: 30px 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #666;
+            font-size: 0.95em;
+        }
+
+        .update-time {
+            color: #999;
+            font-size: 0.85em;
+            margin-top: 10px;
+        }
+
+        /* ============= 话题分块 ============= */
+        .topic-section {
+            margin-bottom: 30px;
+        }
+
+        .topic-title {
+            background: white;
+            padding: 15px 20px;
+            border-radius: 8px 8px 0 0;
+            border-left: 5px solid #667eea;
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 0;
+        }
+
+        .topic-content {
+            background: white;
+            padding: 20px;
+            border-radius: 0 0 8px 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .no-news {
+            color: #999;
+            text-align: center;
+            padding: 30px;
+            font-style: italic;
+        }
+
+        /* ============= 新闻卡片 ============= */
+        .news-card {
+            border-left: 4px solid #667eea;
+            padding: 15px;
+            margin-bottom: 15px;
+            background: #f9f9f9;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        .news-card:hover {
+            background: #f0f0f0;
+            transform: translateX(5px);
+            box-shadow: 0 2px 8px rgba(102, 126, 234, 0.2);
+        }
+
+        .news-title {
+            font-size: 1.1em;
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        .news-title a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        .news-title a:hover {
+            text-decoration: underline;
+        }
+
+        .news-summary {
+            color: #666;
+            font-size: 0.95em;
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+
+        .news-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            font-size: 0.85em;
+            color: #999;
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .keywords {
+            display: inline-flex;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+
+        .keyword-tag {
+            background: #e8eaf6;
+            color: #667eea;
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-size: 0.8em;
+        }
+
+        /* ============= 底部 ============= */
+        footer {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            color: #999;
+            margin-top: 40px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            font-size: 0.9em;
+        }
+
+        footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        /* ============= 响应式设计（手机） ============= */
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+
+            header h1 {
+                font-size: 1.8em;
+            }
+
+            .topic-title {
+                font-size: 1.1em;
+            }
+
+            .news-card {
+                padding: 12px;
+            }
+
+            .news-title {
+                font-size: 1em;
+            }
+
+            .news-summary {
+                font-size: 0.9em;
+            }
+
+            .news-meta {
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 头部 -->
+        <header>
+            <h1>📰 Daily Brief</h1>
+            <p>个人信息推送站</p>
+            <div class="update-time">最后更新: 2026年05月22日 14:43:19</div>
+        </header>
+
+        <!-- 主体：各话题分块 -->
+        <main>
+    <section class="topic-section" id="topic-rwa">
+        <h2 class="topic-title">RWA现实资产代币化</h2>
+        <div class="topic-content">
+            <div class="no-news">
+                📭 暂无相关新闻更新
+            </div>
+        </div>
+    </section>
+    <section class="topic-section" id="topic-ai">
+        <h2 class="topic-title">AI行业动态</h2>
+        <div class="topic-content">
+            <div class="no-news">
+                📭 暂无相关新闻更新
+            </div>
+        </div>
+    </section>
+    <section class="topic-section" id="topic-stocks">
+        <h2 class="topic-title">A股美股</h2>
+        <div class="topic-content">
+            <div class="no-news">
+                📭 暂无相关新闻更新
+            </div>
+        </div>
+    </section>
+        </main>
+
+        <!-- 底部 -->
+        <footer>
+            <p>
+                🤖 由 <a href="https://github.com/spike04-bug/daily-brief" target="_blank">Daily Brief</a> 自动生成
+            </p>
+            <p style="margin-top: 10px; font-size: 0.85em;">
+                下一次更新: 明天 08:00 (Asia/Shanghai)
+            </p>
+        </footer>
+    </div>
+</body>
+</html>

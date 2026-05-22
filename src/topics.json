@@ -1,0 +1,71 @@
+{
+  "topics": [
+    {
+      "name": "RWA现实资产代币化",
+      "id": "rwa",
+      "keywords": [
+        "RWA tokenization",
+        "国债代币化",
+        "房产token化",
+        "贝莱德BUIDL",
+        "Ondo Finance"
+      ],
+      "focus": [
+        "市场规模数据",
+        "监管政策",
+        "机构入场",
+        "中国/香港合规进展"
+      ],
+      "rss_feeds": [
+        "https://www.coindesk.com/arc/outboundfeeds/rss.xml"
+      ]
+    },
+    {
+      "name": "AI行业动态",
+      "id": "ai",
+      "keywords": [
+        "AI Agent",
+        "MCP协议",
+        "Claude更新",
+        "Coze平台",
+        "大模型发布"
+      ],
+      "focus": [
+        "工具生态更新",
+        "Agent工作流",
+        "新模型能力"
+      ],
+      "rss_feeds": [
+        "https://36kr.com/feed"
+      ]
+    },
+    {
+      "name": "A股美股",
+      "id": "stocks",
+      "keywords": [
+        "上证指数",
+        "沪深300",
+        "美联储",
+        "美股三大指数",
+        "A股板块轮动"
+      ],
+      "focus": [
+        "大盘走势",
+        "重要政策/数据发布",
+        "板块热点",
+        "美联储决议"
+      ],
+      "rss_feeds": [
+        "http://finance.sina.com.cn/realstock/company/sh000001/nc.shtml"
+      ]
+    }
+  ],
+  "config": {
+    "update_time": "08:00",
+    "timezone": "Asia/Shanghai",
+    "news_sources": [
+      "google_news",
+      "rss_feeds"
+    ]
+  }
+}

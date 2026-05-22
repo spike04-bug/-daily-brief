@@ -1,0 +1,7 @@
+# 新闻RSS解析
+feedparser>=6.0.11
+
+# 后续可能用到的库（先预留）
+# requests==2.31.0      # HTTP请求
+# jinja2==3.1.2         # HTML模板引擎
+# python-dateutil==2.8.2  # 日期处理
